@@ -1,3 +1,15 @@
+#书写规则
+## 1. 代码高亮
+
+具体使用方法是用三个“`”（非数字键1左边那个）包住代码块即可
+
+声明语言类型的话在后面加语言名称如：
+
+>     ```python  
+>   
+>     //python代码  
+>   
+>     ```  
 
 # 参考链接
 [开始使用 Markdown](http://ued.taobao.org/blog/2012/07/getting-started-with-markdown/)
