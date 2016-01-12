@@ -1,5 +1,5 @@
 ### 后台运行脚本 
-> [linux后台运行命令](http://blog.csdn.net/qujinhua19851006/article/details/8064646 )
+
 
 > monitor.sh &            --shell终端断掉脚本就停止运行了
 
@@ -10,3 +10,6 @@
 > (monitor.sh &)          --关闭shell终端，命令继续后台运行
 
 > disown -h %1
+
+# 参考链接
+[linux后台运行命令](http://blog.csdn.net/qujinhua19851006/article/details/8064646 )
