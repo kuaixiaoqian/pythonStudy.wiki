@@ -3,3 +3,5 @@
 [vim显示行号、语法高亮、自动缩进的设置](http://blog.csdn.net/chuanj1985/article/details/6873830)
 
 [如何以指定文件编码打开文本文件？](http://www.douban.com/group/topic/11423849/)
+
+[e297: write error in swap file](http://blog.csdn.net/lansesl2008/article/details/18406261)
