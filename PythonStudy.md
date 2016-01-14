@@ -44,6 +44,17 @@
    listtest=["省","市","县"]
    print   keyw in listtest:
 ```
+## 8. 正则匹配中文
+匹配中文有两个注意事项：1.将“带匹配汉字”转码为“Unicode”;2.正则表达式要添加：“u”关键字
+```python
+   import sys
+   import re
+   hangye="重庆市新厦房地产开发有限公司"
+   match=re.split(ur'[房地产]',hangye.decode("utf-8"))
+   if len(match)>1:
+       name=match[0].encode("utf-8")	
+       angye=match[1].encode("utf-8")	
+       print name,angye
+```
 
-python 正则删除
- print sys.argv[1]
+#参考链接：
