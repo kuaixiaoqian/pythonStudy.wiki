@@ -5,3 +5,5 @@
 [如何以指定文件编码打开文本文件？](http://www.douban.com/group/topic/11423849/)
 
 [e297: write error in swap file](http://blog.csdn.net/lansesl2008/article/details/18406261)
+
+[vi/vim使用进阶: 指随意动，移动如飞 (二)](http://easwy.com/blog/archives/advanced-vim-skills-advanced-move-method/)
