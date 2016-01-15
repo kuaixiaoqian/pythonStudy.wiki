@@ -15,3 +15,5 @@
 [开始使用 Markdown](http://ued.taobao.org/blog/2012/07/getting-started-with-markdown/)
 
 [如何在GitHub使用高亮语法](http://blog.csdn.net/editcue/article/details/21109439)
+
+[上传文件到github的方法](http://www.cnblogs.com/findingsea/archive/2012/08/27/2654549.html)
