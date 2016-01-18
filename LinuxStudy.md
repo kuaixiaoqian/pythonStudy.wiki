@@ -17,3 +17,5 @@
 [Linux下ps查找进程用kill终止命令](http://os.51cto.com/art/200905/125605.htm)
 
 [SCP 命令](http://www.cnblogs.com/hitwtx/archive/2011/11/16/2251254.html)
+
+[Linux 进程状态 说明](http://blog.csdn.net/tianlesoftware/article/details/6457487)
