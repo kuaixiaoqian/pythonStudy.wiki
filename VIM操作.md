@@ -7,3 +7,5 @@
 [e297: write error in swap file](http://blog.csdn.net/lansesl2008/article/details/18406261)
 
 [vi/vim使用进阶: 指随意动，移动如飞 (二)](http://easwy.com/blog/archives/advanced-vim-skills-advanced-move-method/)
+
+[vim全局替换命令](http://andyss.blog.51cto.com/315552/131652)
