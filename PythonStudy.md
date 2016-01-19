@@ -5,6 +5,8 @@
 [Python正则表达式匹配中文](http://blog.csdn.net/gatieme/article/details/43235791)
 
 [字符串](http://www.wklken.me/posts/2013/03/10/python-base-string.html)
+
+[Python 异常处理](http://www.runoob.com/python/python-exceptions.html)
 ## 1. 获取 参数
 ```python
     import sys
@@ -62,4 +64,3 @@
        angye=match[1].encode("utf-8")	
        print name,angye
 ```
-
