@@ -1,4 +1,10 @@
 #python学习基础
+#参考链接：
+[Python正则表达式指南](http://www.cnblogs.com/huxi/archive/2010/07/04/1771073.html)
+
+[Python正则表达式匹配中文](http://blog.csdn.net/gatieme/article/details/43235791)
+
+[字符串](http://www.wklken.me/posts/2013/03/10/python-base-string.html)
 ## 1. 获取 参数
 ```python
     import sys
@@ -57,7 +63,3 @@
        print name,angye
 ```
 
-#参考链接：
-[Python正则表达式指南](http://www.cnblogs.com/huxi/archive/2010/07/04/1771073.html)
-
-[Python正则表达式匹配中文](http://blog.csdn.net/gatieme/article/details/43235791)
