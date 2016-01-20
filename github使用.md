@@ -17,3 +17,5 @@
 [如何在GitHub使用高亮语法](http://blog.csdn.net/editcue/article/details/21109439)
 
 [上传文件到github的方法](http://www.cnblogs.com/findingsea/archive/2012/08/27/2654549.html)
+
+[Git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
