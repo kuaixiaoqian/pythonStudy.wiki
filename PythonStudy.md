@@ -9,6 +9,8 @@
 [Python字符编码详解](http://www.cnblogs.com/huxi/articles/1897271.html)
 
 [Python 异常处理](http://www.runoob.com/python/python-exceptions.html)
+
+[python 如何计算时间差](http://blog.csdn.net/dingyaguang117/article/details/7604365)
 ## 1. 获取 参数
 ```python
     import sys
