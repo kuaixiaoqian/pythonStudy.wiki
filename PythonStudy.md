@@ -13,6 +13,8 @@
 [python 如何计算时间差](http://blog.csdn.net/dingyaguang117/article/details/7604365)
 
 [Python函数中的局部变量和全局变量](http://c.biancheng.net/cpp/html/1827.html)
+
+[python时间操作](http://5iqiong.blog.51cto.com/2999926/1110951)
 ## 1. 获取 参数
 ```python
     import sys
