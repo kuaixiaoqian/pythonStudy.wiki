@@ -19,3 +19,5 @@
 [上传文件到github的方法](http://www.cnblogs.com/findingsea/archive/2012/08/27/2654549.html)
 
 [Git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+
+[使用github管理Eclipse分布式项目开发](http://blog.csdn.net/tonny_guan/article/details/7422073)
