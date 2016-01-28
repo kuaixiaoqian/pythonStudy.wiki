@@ -19,6 +19,8 @@
 [python时间操作](http://5iqiong.blog.51cto.com/2999926/1110951)
 
 [python对文件进行读写操作](http://sucre.blog.51cto.com/1084905/382760)
+
+[PYTHON IDE —— PYDEV的一些个性化设置](http://smilejay.com/2011/12/pydev_configuration/)
 ## 1. 获取 参数
 ```python
     import sys
