@@ -6,6 +6,8 @@
 
 [字符串](http://www.wklken.me/posts/2013/03/10/python-base-string.html)
 
+[对列表中的字符串，按字符串长度排序](http://blog.csdn.net/nrs12345/article/details/4895444)
+
 [Python字符编码详解](http://www.cnblogs.com/huxi/articles/1897271.html)
 
 [Python 异常处理](http://www.runoob.com/python/python-exceptions.html)
