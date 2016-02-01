@@ -9,3 +9,6 @@
 [vi/vim使用进阶: 指随意动，移动如飞 (二)](http://easwy.com/blog/archives/advanced-vim-skills-advanced-move-method/)
 
 [vim全局替换命令](http://andyss.blog.51cto.com/315552/131652)
+
+#神奇的命令
+     vi指令 :g/^/m0   将文本行倒序排列
