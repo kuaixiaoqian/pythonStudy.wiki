@@ -21,3 +21,5 @@
 [Linux 进程状态 说明](http://blog.csdn.net/tianlesoftware/article/details/6457487)
 
 [利用Linux命令行进行文本按行去重并按重复次数排序](http://blog.csdn.net/xia7139/article/details/11714515)
+
+[实例详细说明linux下去除重复行命令uniq](http://blog.51yip.com/shell/1022.html)
