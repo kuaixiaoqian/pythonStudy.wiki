@@ -23,3 +23,5 @@
 [利用Linux命令行进行文本按行去重并按重复次数排序](http://blog.csdn.net/xia7139/article/details/11714515)
 
 [实例详细说明linux下去除重复行命令uniq](http://blog.51yip.com/shell/1022.html)
+
+[Linux：使用awk命令获取文本的某一行，某一列  ](http://blog.163.com/yuanwuhen@126/blog/static/16671908420129111443343/)
