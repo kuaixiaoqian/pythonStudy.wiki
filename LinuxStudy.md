@@ -19,3 +19,5 @@
 [SCP 命令](http://www.cnblogs.com/hitwtx/archive/2011/11/16/2251254.html)
 
 [Linux 进程状态 说明](http://blog.csdn.net/tianlesoftware/article/details/6457487)
+
+[利用Linux命令行进行文本按行去重并按重复次数排序](http://blog.csdn.net/xia7139/article/details/11714515)
