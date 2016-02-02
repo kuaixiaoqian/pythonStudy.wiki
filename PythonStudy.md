@@ -23,6 +23,8 @@
 [PYTHON IDE —— PYDEV的一些个性化设置](http://smilejay.com/2011/12/pydev_configuration/)
 
 [python操作Excel读写--使用xlrd](http://www.cnblogs.com/lhj588/archive/2012/01/06/2314181.html)
+
+[Python os模块常用部分功能总结](http://developer.51cto.com/art/201003/186045.htm)
 ## 1. 获取 参数
 ```python
     import sys
