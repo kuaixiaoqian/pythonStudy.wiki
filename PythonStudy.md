@@ -21,6 +21,8 @@
 [python对文件进行读写操作](http://sucre.blog.51cto.com/1084905/382760)
 
 [PYTHON IDE —— PYDEV的一些个性化设置](http://smilejay.com/2011/12/pydev_configuration/)
+
+[python操作Excel读写--使用xlrd](http://www.cnblogs.com/lhj588/archive/2012/01/06/2314181.html)
 ## 1. 获取 参数
 ```python
     import sys
