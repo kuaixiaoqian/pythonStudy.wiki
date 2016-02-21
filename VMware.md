@@ -6,3 +6,5 @@
 [解决VMware Tools installation cannot be started manually while Easy Install is in progress. ](http://89wyz.blog.51cto.com/950360/271596)
 
 [ubuntu开机直接进入命令行模式 ](http://blog.csdn.net/odaynot/article/details/7667251)
+
+[vmware 收缩硬盘大小](http://www.csdn123.com/html/mycsdn20140110/0b/0b062e386e846da4cbc87756c033156f.html)
