@@ -25,3 +25,5 @@
 [实例详细说明linux下去除重复行命令uniq](http://blog.51yip.com/shell/1022.html)
 
 [Linux：使用awk命令获取文本的某一行，某一列  ](http://blog.163.com/yuanwuhen@126/blog/static/16671908420129111443343/)
+
+[最常用的linux命令wget，wget使用方法](http://www.360doc.com/content/11/0526/22/606382_119642374.shtml)
