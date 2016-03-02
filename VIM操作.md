@@ -10,6 +10,8 @@
 
 [vim全局替换命令](http://andyss.blog.51cto.com/315552/131652)
 
+[vim 将文件从dos格式转换到unix格式](http://blog.csdn.net/lovelirui/article/details/6282940)
+
 #神奇的命令
 ##1. 将文本行倒序排列
      vi指令 :g/^/m0   
