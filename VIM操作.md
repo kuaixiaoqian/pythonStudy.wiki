@@ -12,6 +12,8 @@
 
 [vim 将文件从dos格式转换到unix格式](http://blog.csdn.net/lovelirui/article/details/6282940)
 
+[在vim中快速复制粘贴多行](https://ruby-china.org/topics/4266)
+
 #神奇的命令
 ##1. 将文本行倒序排列
      vi指令 :g/^/m0   
